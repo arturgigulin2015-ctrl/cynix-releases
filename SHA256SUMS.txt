@@ -1,3 +1,3 @@
-05f7060ccbdfc8ddb14b3c06896c8e6d11b8d3960f6c10dcb508dad4aca95227  ./Linux/ARM64/Cynix-0.2.6-testnet-Linux-ARM64.zip
-214521e85c4b6fdcef3f8544091f9cc74efba95a9914f8fcf793c033e09657c4  ./Linux/x64/Cynix-0.2.6-testnet-Linux-x64.zip
-4b500df56408ceadf0c123ac2a1d157a877dee8e5276d31e737496332450e042  ./Windows/Cynix-0.2.6-testnet-Windows.zip
+e92b56660850550c458cb9dd16f5b3b6a17617f954eb2b3c31202b2e3d4eb980  ./Linux/ARM64/Cynix-0.3.0-testnet-Linux-ARM64.zip
+105c20986673ce921df59abf54eda9cb1892a9620280ed86e599de99283a3718  ./Linux/x64/Cynix-0.3.0-testnet-Linux-x64.zip
+ff66c6e92a4e1b78f079e3b7c5b4150882e78e07c0c04d7236e6549f60e11d7f  ./Windows/Cynix-0.3.0-testnet-Windows.zip
